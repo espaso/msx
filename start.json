@@ -1,5 +1,5 @@
 {
   "name": "TV Ao Vivo",
   "version": "1.0.0",
-  "parameter": "content:https://espaso.github.io/msx/youtube_tv.json"
+  "parameter": "menu:https://espaso.github.io/msx/youtube_tv.json"
 }
