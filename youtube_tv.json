@@ -22,7 +22,7 @@
         "items": [
           {
             "title": "Adult Swim FHD",
-            "action": "video:http://main.kraps.pw:80/346091887/783902286/399.m3u8",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/399.ts",
             "image": "https://pbs.twimg.com/media/F9w9YPkWwAAvInS.jpg",
             "imageFiller": "fit"
           },
