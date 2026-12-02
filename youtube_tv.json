@@ -1,0 +1,4418 @@
+{
+  "name": "Minha TV",
+  "version": "1.0.0",
+  "headline": "Minha TV",
+  "background": "#101010",
+  "style": "default",
+  "menu": [
+    {
+      "id": "cat_1",
+      "icon": "live-tv",
+      "label": "Favoritos",
+      "data": {
+        "type": "list",
+        "headline": "Favoritos",
+        "background": "#101010",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "fit"
+        },
+        "items": [
+          {
+            "title": "Adult Swim FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/399.m3u8",
+            "image": "https://pbs.twimg.com/media/F9w9YPkWwAAvInS.jpg",
+            "imageFiller": "fit",
+            "playerLabel": "Adult Swim FHD"
+          },
+          {
+            "title": "Adult Swim HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1243.m3u8",
+            "image": "https://pbs.twimg.com/media/F9w9YPkWwAAvInS.jpg",
+            "imageFiller": "fit",
+            "playerLabel": "Adult Swim HD"
+          },
+          {
+            "title": "Cartoon Network FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/724.m3u8",
+            "image": "http://canais.is/imgs/cartoon-v1.png",
+            "imageFiller": "fit",
+            "playerLabel": "Cartoon Network FHD"
+          },
+          {
+            "title": "Cartoon Network HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/381.m3u8",
+            "image": "http://canais.is/imgs/cartoon-v1.png",
+            "imageFiller": "fit",
+            "playerLabel": "Cartoon Network HD"
+          },
+          {
+            "title": "Discovery Science FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/588.m3u8",
+            "image": "http://canais.is/imgs/discoveryscience-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery Science FHD"
+          },
+          {
+            "title": "Discovery Science HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/589.m3u8",
+            "image": "http://canais.is/imgs/discoveryscience-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery Science HD"
+          },
+          {
+            "title": "History FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/602.m3u8",
+            "image": "http://canais.is/imgs/history-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "History FHD"
+          },
+          {
+            "title": "History HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/603.m3u8",
+            "image": "http://canais.is/imgs/history-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "History HD"
+          },
+          {
+            "title": "History 2 FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/957.m3u8",
+            "image": "http://canais.is/imgs/history2-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "History 2 FHD"
+          },
+          {
+            "title": "History 2 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/601.m3u8",
+            "image": "http://canais.is/imgs/history2-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "History 2 HD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat_2",
+      "icon": "live-tv",
+      "label": "Principais",
+      "data": {
+        "type": "list",
+        "headline": "Principais",
+        "background": "#101010",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "fit"
+        },
+        "items": [
+          {
+            "title": "01 - Band",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112375.m3u8",
+            "image": "https://static.wikia.nocookie.net/logopedia/images/c/c0/Band_logo_with_wordmark.svg/revision/latest/scale-to-width-down/250?cb=20211031145742",
+            "imageFiller": "fit",
+            "playerLabel": "01 - Band"
+          },
+          {
+            "title": "02 - Record TV",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112376.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/pt/1/13/Logotipo_da_Rede_Record.png",
+            "imageFiller": "fit",
+            "playerLabel": "02 - Record TV"
+          },
+          {
+            "title": "03 - SBT",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112377.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/pt/thumb/4/41/Logotipo_do_SBT.svg/500px-Logotipo_do_SBT.svg.png",
+            "imageFiller": "fit",
+            "playerLabel": "03 - SBT"
+          },
+          {
+            "title": "04 - Globo",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112378.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "04 - Globo"
+          },
+          {
+            "title": "05 - RedeTV",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112379.m3u8",
+            "image": "http://canais.is/imgs/redetv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "05 - RedeTV"
+          },
+          {
+            "title": "06 - Band News",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112380.m3u8",
+            "image": "http://canais.is/imgs/bandnews-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "06 - Band News"
+          },
+          {
+            "title": "07 - Record News",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112381.m3u8",
+            "image": "http://canais.is/imgs/recordnews-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "07 - Record News"
+          },
+          {
+            "title": "08 - Globo News",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112382.m3u8",
+            "image": "http://canais.is/imgs/globonews-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "08 - Globo News"
+          },
+          {
+            "title": "09 - CNN Brasil",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112383.m3u8",
+            "image": "http://canais.is/imgs/cnn-v2.png",
+            "imageFiller": "fit",
+            "playerLabel": "09 - CNN Brasil"
+          },
+          {
+            "title": "10 - Telecine Action",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112384.m3u8",
+            "image": "http://canais.is/imgs/telecine-action.png",
+            "imageFiller": "fit",
+            "playerLabel": "10 - Telecine Action"
+          },
+          {
+            "title": "11 - Telecine Cult",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112385.m3u8",
+            "image": "http://canais.is/imgs/telecine-cult.png",
+            "imageFiller": "fit",
+            "playerLabel": "11 - Telecine Cult"
+          },
+          {
+            "title": "12 - Telecine Fun",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112386.m3u8",
+            "image": "http://canais.is/imgs/telecine-fun.png",
+            "imageFiller": "fit",
+            "playerLabel": "12 - Telecine Fun"
+          },
+          {
+            "title": "13 - Telecine Pipoca",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112387.m3u8",
+            "image": "http://canais.is/imgs/telecine-pipoca.png",
+            "imageFiller": "fit",
+            "playerLabel": "13 - Telecine Pipoca"
+          },
+          {
+            "title": "14 - Telecine Premium",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112388.m3u8",
+            "image": "http://canais.is/imgs/telecine-premium.png",
+            "imageFiller": "fit",
+            "playerLabel": "14 - Telecine Premium"
+          },
+          {
+            "title": "15 - Telecine Touch",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112389.m3u8",
+            "image": "http://canais.is/imgs/telecine-touch.png",
+            "imageFiller": "fit",
+            "playerLabel": "15 - Telecine Touch"
+          },
+          {
+            "title": "16 - HBO",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112390.m3u8",
+            "image": "http://canais.is/imgs/hbo-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "16 - HBO"
+          },
+          {
+            "title": "17 - HBO 2",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112391.m3u8",
+            "image": "http://canais.is/imgs/hbo2-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "17 - HBO 2"
+          },
+          {
+            "title": "18 - HBO Family",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112392.m3u8",
+            "image": "http://canais.is/imgs/hbofamily-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "18 - HBO Family"
+          },
+          {
+            "title": "19 - HBO Mundi",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112393.m3u8",
+            "image": "http://canais.is/imgs/hbomundi-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "19 - HBO Mundi"
+          },
+          {
+            "title": "20 - HBO Pop",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112394.m3u8",
+            "image": "http://canais.is/imgs/hbopop-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "20 - HBO Pop"
+          },
+          {
+            "title": "21 - HBO Signature",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112395.m3u8",
+            "image": "http://canais.is/imgs/hbosignature-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "21 - HBO Signature"
+          },
+          {
+            "title": "22 - HBO Xtreme",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112396.m3u8",
+            "image": "http://canais.is/imgs/hboxtreme-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "22 - HBO Xtreme"
+          },
+          {
+            "title": "23 - HBO+",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112397.m3u8",
+            "image": "http://canais.is/imgs/hboplus-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "23 - HBO+"
+          },
+          {
+            "title": "24 - A&E",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112398.m3u8",
+            "image": "http://canais.is/imgs/ae-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "24 - A&E"
+          },
+          {
+            "title": "25 - AMC",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112399.m3u8",
+            "image": "http://canais.is/imgs/amc-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "25 - AMC"
+          },
+          {
+            "title": "26 - AXN",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112400.m3u8",
+            "image": "http://canais.is/imgs/axn-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "26 - AXN"
+          },
+          {
+            "title": "27 - Canal Sony",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112401.m3u8",
+            "image": "http://canais.is/imgs/sony-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "27 - Canal Sony"
+          },
+          {
+            "title": "28 - Cinemax",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112402.m3u8",
+            "image": "http://canais.is/imgs/cinemax-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "28 - Cinemax"
+          },
+          {
+            "title": "29 - Megapix",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112403.m3u8",
+            "image": "http://canais.is/imgs/megapix-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "29 - Megapix"
+          },
+          {
+            "title": "31 - Space",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112405.m3u8",
+            "image": "http://canais.is/imgs/space-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "31 - Space"
+          },
+          {
+            "title": "32 - Studio Universal",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112406.m3u8",
+            "image": "http://canais.is/imgs/studiouniversal-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "32 - Studio Universal"
+          },
+          {
+            "title": "33 - TNT",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112407.m3u8",
+            "image": "http://canais.is/imgs/tnt.png",
+            "imageFiller": "fit",
+            "playerLabel": "33 - TNT"
+          },
+          {
+            "title": "34 - Universal TV",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112408.m3u8",
+            "image": "http://canais.is/imgs/universal-tv.png",
+            "imageFiller": "fit",
+            "playerLabel": "34 - Universal TV"
+          },
+          {
+            "title": "35 - Warner Channel",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112409.m3u8",
+            "image": "http://canais.is/imgs/warner-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "35 - Warner Channel"
+          },
+          {
+            "title": "36 - Cartoon Network",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112410.m3u8",
+            "image": "http://canais.is/imgs/cartoon-v1.png",
+            "imageFiller": "fit",
+            "playerLabel": "36 - Cartoon Network"
+          },
+          {
+            "title": "37 - Nickelodeon Classico",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1138677.m3u8",
+            "image": "https://images.pluto.tv/channels/6824ce10c5d53e1351ceb8d1/logo.png",
+            "imageFiller": "fit",
+            "playerLabel": "37 - Nickelodeon Classico"
+          },
+          {
+            "title": "38 - Animal Planet",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112412.m3u8",
+            "image": "http://canais.is/imgs/animalplanet-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "38 - Animal Planet"
+          },
+          {
+            "title": "39 - Discovery Channel",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112413.m3u8",
+            "image": "http://canais.is/imgs/discovery-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "39 - Discovery Channel"
+          },
+          {
+            "title": "40 - Discovery H&H",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112414.m3u8",
+            "image": "http://canais.is/imgs/discoveryhomeandhealth-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "40 - Discovery H&H"
+          },
+          {
+            "title": "41 - Discovery Science",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112415.m3u8",
+            "image": "http://canais.is/imgs/discoveryscience-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "41 - Discovery Science"
+          },
+          {
+            "title": "42 - Discovery Theater",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112416.m3u8",
+            "image": "http://canais.is/imgs/discoverytheater-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "42 - Discovery Theater"
+          },
+          {
+            "title": "43 - Discovery Turbo",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112417.m3u8",
+            "image": "http://canais.is/imgs/discoveryturbo-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "43 - Discovery Turbo"
+          },
+          {
+            "title": "44 - Discovery World",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112418.m3u8",
+            "image": "http://canais.is/imgs/discoveryworld-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "44 - Discovery World"
+          },
+          {
+            "title": "45 - History",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112419.m3u8",
+            "image": "http://canais.is/imgs/history-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "45 - History"
+          },
+          {
+            "title": "46 - History 2",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112420.m3u8",
+            "image": "http://canais.is/imgs/history2-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "46 - History 2"
+          },
+          {
+            "title": "47 - ID - Investigação Discovery",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112421.m3u8",
+            "image": "http://canais.is/imgs/ID-discovery-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "47 - ID - Investigação Discovery"
+          },
+          {
+            "title": "48 - ESPN",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112422.m3u8",
+            "image": "http://canais.is/imgs/espn-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "48 - ESPN"
+          },
+          {
+            "title": "49 - SporTV",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112423.m3u8",
+            "image": "http://canais.is/imgs/sportv.png",
+            "imageFiller": "fit",
+            "playerLabel": "49 - SporTV"
+          },
+          {
+            "title": "50 - Premiere Clubes",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112424.m3u8",
+            "image": "http://canais.is/imgs/premiere-clube.png",
+            "imageFiller": "fit",
+            "playerLabel": "50 - Premiere Clubes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat_3",
+      "icon": "live-tv",
+      "label": "Band",
+      "data": {
+        "type": "list",
+        "headline": "Band",
+        "background": "#101010",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "fit"
+        },
+        "items": [
+          {
+            "title": "01 - Band SP FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/559.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "01 - Band SP FHD"
+          },
+          {
+            "title": "01 - Band SP HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/560.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "01 - Band SP HD"
+          },
+          {
+            "title": "01 - Band SP SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/557.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "01 - Band SP SD"
+          },
+          {
+            "title": "Band Alagoas HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/638738.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band Alagoas HD"
+          },
+          {
+            "title": "Band Arapuan FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/588461.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band Arapuan FHD"
+          },
+          {
+            "title": "Band Arapuan HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1247.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band Arapuan HD"
+          },
+          {
+            "title": "Band Arapuan SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/588462.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band Arapuan SD"
+          },
+          {
+            "title": "Band BA HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/638745.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band BA HD"
+          },
+          {
+            "title": "Band Bahia",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1416.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band Bahia"
+          },
+          {
+            "title": "Band Belém HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/638741.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band Belém HD"
+          },
+          {
+            "title": "Band Brasilia",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1417.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band Brasilia"
+          },
+          {
+            "title": "Band Campinas HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/638740.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band Campinas HD"
+          },
+          {
+            "title": "Band Ceará HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/638739.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band Ceará HD"
+          },
+          {
+            "title": "Band GO HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/638737.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band GO HD"
+          },
+          {
+            "title": "Band Minas HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/638733.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band Minas HD"
+          },
+          {
+            "title": "Band PE HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/638734.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band PE HD"
+          },
+          {
+            "title": "Band PR HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/638743.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band PR HD"
+          },
+          {
+            "title": "Band Rio de Janeiro",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1414.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band Rio de Janeiro"
+          },
+          {
+            "title": "Band RN HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/638744.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band RN HD"
+          },
+          {
+            "title": "Band RS FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/558.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band RS FHD"
+          },
+          {
+            "title": "Band RS HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142570.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band RS HD"
+          },
+          {
+            "title": "Band SC TVBV HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/638732.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band SC TVBV HD"
+          },
+          {
+            "title": "Band SJC HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/638735.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band SJC HD"
+          },
+          {
+            "title": "Band SJC HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/638736.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band SJC HD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat_4",
+      "icon": "live-tv",
+      "label": "Globo Capital",
+      "data": {
+        "type": "list",
+        "headline": "Globo Capital",
+        "background": "#101010",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "fit"
+        },
+        "items": [
+          {
+            "title": "01 - Globo SP FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/58.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "01 - Globo SP FHD"
+          },
+          {
+            "title": "01 - Globo SP HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/565984.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "01 - Globo SP HD"
+          },
+          {
+            "title": "01 - Globo SP SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/57.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "01 - Globo SP SD"
+          },
+          {
+            "title": "02 - Globo RJ FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/52.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "02 - Globo RJ FHD"
+          },
+          {
+            "title": "02 - Globo RJ HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/53.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "02 - Globo RJ HD"
+          },
+          {
+            "title": "02 - Globo RJ SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/51.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "02 - Globo RJ SD"
+          },
+          {
+            "title": "03 - Globo RS FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1484.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "03 - Globo RS FHD"
+          },
+          {
+            "title": "03 - Globo RS HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/49.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "03 - Globo RS HD"
+          },
+          {
+            "title": "03 - Globo RS SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/873.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "03 - Globo RS SD"
+          },
+          {
+            "title": "04 - Globo SC FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142463.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "04 - Globo SC FHD"
+          },
+          {
+            "title": "04 - Globo SC HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1029.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "04 - Globo SC HD"
+          },
+          {
+            "title": "04 - Globo SC SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140866.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "04 - Globo SC SD"
+          },
+          {
+            "title": "05 - Globo MG FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/566004.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "05 - Globo MG FHD"
+          },
+          {
+            "title": "05 - Globo MG HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/854.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "05 - Globo MG HD"
+          },
+          {
+            "title": "05 - Globo MG SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140867.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "05 - Globo MG SD"
+          },
+          {
+            "title": "06 - Globo BA FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1276.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "06 - Globo BA FHD"
+          },
+          {
+            "title": "06 - Globo BA HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/24.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "06 - Globo BA HD"
+          },
+          {
+            "title": "06 - Globo BA SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/23.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "06 - Globo BA SD"
+          },
+          {
+            "title": "07 - Globo PR FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140868.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "07 - Globo PR FHD"
+          },
+          {
+            "title": "07 - Globo PR HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/56.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "07 - Globo PR HD"
+          },
+          {
+            "title": "07 - Globo PR SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/55.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "07 - Globo PR SD"
+          },
+          {
+            "title": "08 - Globo DF FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1277.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "08 - Globo DF FHD"
+          },
+          {
+            "title": "08 - Globo DF HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1278.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "08 - Globo DF HD"
+          },
+          {
+            "title": "08 - Globo DF SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/26.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "08 - Globo DF SD"
+          },
+          {
+            "title": "09 - Globo AC FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140869.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "09 - Globo AC FHD"
+          },
+          {
+            "title": "09 - Globo AC HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140870.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "09 - Globo AC HD"
+          },
+          {
+            "title": "09 - Globo AC SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140871.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "09 - Globo AC SD"
+          },
+          {
+            "title": "10 - Globo AL FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142644.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "10 - Globo AL FHD"
+          },
+          {
+            "title": "10 - Globo AL HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/35.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "10 - Globo AL HD"
+          },
+          {
+            "title": "10 - Globo AL SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140905.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "10 - Globo AL SD"
+          },
+          {
+            "title": "11 - Globo AM FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/600528.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "11 - Globo AM FHD"
+          },
+          {
+            "title": "11 - Globo AM HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140906.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "11 - Globo AM HD"
+          },
+          {
+            "title": "11 - Globo AM SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140907.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "11 - Globo AM SD"
+          },
+          {
+            "title": "12 - Globo AP FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/22.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "12 - Globo AP FHD"
+          },
+          {
+            "title": "12 - Globo AP HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140909.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "12 - Globo AP HD"
+          },
+          {
+            "title": "12 - Globo AP SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140910.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "12 - Globo AP SD"
+          },
+          {
+            "title": "13 - Globo CE FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1474.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "13 - Globo CE FHD"
+          },
+          {
+            "title": "13 - Globo CE HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/79.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "13 - Globo CE HD"
+          },
+          {
+            "title": "13 - Globo CE SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/78.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "13 - Globo CE SD"
+          },
+          {
+            "title": "14 - Globo ES FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1272.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "14 - Globo ES FHD"
+          },
+          {
+            "title": "14 - Globo ES HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1271.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "14 - Globo ES HD"
+          },
+          {
+            "title": "14 - Globo ES SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140911.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "14 - Globo ES SD"
+          },
+          {
+            "title": "15 - Globo GO FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1245.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "15 - Globo GO FHD"
+          },
+          {
+            "title": "15 - Globo GO HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/888.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "15 - Globo GO HD"
+          },
+          {
+            "title": "15 - Globo GO SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140912.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "15 - Globo GO SD"
+          },
+          {
+            "title": "16 - Globo MA FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/656904.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "16 - Globo MA FHD"
+          },
+          {
+            "title": "16 - Globo MA HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1109724.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "16 - Globo MA HD"
+          },
+          {
+            "title": "16 - Globo MA SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140915.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "16 - Globo MA SD"
+          },
+          {
+            "title": "17 - Globo MS FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/566152.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "17 - Globo MS FHD"
+          },
+          {
+            "title": "17 - Globo MS HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/566170.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "17 - Globo MS HD"
+          },
+          {
+            "title": "17 - Globo MS SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140918.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "17 - Globo MS SD"
+          },
+          {
+            "title": "18 - Globo MT FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1456.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "18 - Globo MT FHD"
+          },
+          {
+            "title": "18 - Globo MT HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/842.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "18 - Globo MT HD"
+          },
+          {
+            "title": "18 - Globo MT SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140919.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "18 - Globo MT SD"
+          },
+          {
+            "title": "19 - Globo PA FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110977.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "19 - Globo PA FHD"
+          },
+          {
+            "title": "19 - Globo PA HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/898.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "19 - Globo PA HD"
+          },
+          {
+            "title": "19 - Globo PA SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110978.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "19 - Globo PA SD"
+          },
+          {
+            "title": "20 - Globo PB FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/586230.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "20 - Globo PB FHD"
+          },
+          {
+            "title": "20 - Globo PB HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/61.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "20 - Globo PB HD"
+          },
+          {
+            "title": "20 - Globo PB SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140926.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "20 - Globo PB SD"
+          },
+          {
+            "title": "21 - Globo PE FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/566006.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "21 - Globo PE FHD"
+          },
+          {
+            "title": "21 - Globo PE HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/864.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "21 - Globo PE HD"
+          },
+          {
+            "title": "21 - Globo PE SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/581095.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "21 - Globo PE SD"
+          },
+          {
+            "title": "22 - Globo PI FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140927.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "22 - Globo PI FHD"
+          },
+          {
+            "title": "22 - Globo PI HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/62.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "22 - Globo PI HD"
+          },
+          {
+            "title": "22 - Globo PI SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140928.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "22 - Globo PI SD"
+          },
+          {
+            "title": "23 - Globo RN FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/38.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "23 - Globo RN FHD"
+          },
+          {
+            "title": "23 - Globo RN HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/852.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "23 - Globo RN HD"
+          },
+          {
+            "title": "23 - Globo RN SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/647642.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "23 - Globo RN SD"
+          },
+          {
+            "title": "24 - Globo RO FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "24 - Globo RO FHD"
+          },
+          {
+            "title": "24 - Globo RO HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/870.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "24 - Globo RO HD"
+          },
+          {
+            "title": "24 - Globo RO SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1111.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "24 - Globo RO SD"
+          },
+          {
+            "title": "25 - Globo RR FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140929.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "25 - Globo RR FHD"
+          },
+          {
+            "title": "25 - Globo RR HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/25.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "25 - Globo RR HD"
+          },
+          {
+            "title": "25 - Globo RR SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1107.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "25 - Globo RR SD"
+          },
+          {
+            "title": "26 - Globo SE FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/648119.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "26 - Globo SE FHD"
+          },
+          {
+            "title": "26 - Globo SE HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1316.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "26 - Globo SE HD"
+          },
+          {
+            "title": "26 - Globo SE SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140930.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "26 - Globo SE SD"
+          },
+          {
+            "title": "27 - Globo TO FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/636666.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "27 - Globo TO FHD"
+          },
+          {
+            "title": "27 - Globo TO HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140931.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "27 - Globo TO HD"
+          },
+          {
+            "title": "27 - Globo TO SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1140932.m3u8",
+            "image": "https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png",
+            "imageFiller": "fit",
+            "playerLabel": "27 - Globo TO SD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat_5",
+      "icon": "live-tv",
+      "label": "Record",
+      "data": {
+        "type": "list",
+        "headline": "Record",
+        "background": "#101010",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "fit"
+        },
+        "items": [
+          {
+            "title": "01 - Record TV SP FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1092.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "01 - Record TV SP FHD"
+          },
+          {
+            "title": "01 - Record TV SP HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/571.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "01 - Record TV SP HD"
+          },
+          {
+            "title": "01 - Record TV SP SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/562.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "01 - Record TV SP SD"
+          },
+          {
+            "title": "Record Alagoas HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/643875.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record Alagoas HD"
+          },
+          {
+            "title": "Record Atalaia Sergipe HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/641169.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record Atalaia Sergipe HD"
+          },
+          {
+            "title": "Record Campinas HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/646960.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record Campinas HD"
+          },
+          {
+            "title": "Record Paraná HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/640797.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record Paraná HD"
+          },
+          {
+            "title": "Record Recife HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/641476.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record Recife HD"
+          },
+          {
+            "title": "Record TV Bahia FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1049842.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Bahia FHD"
+          },
+          {
+            "title": "Record TV Bahia HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1088.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Bahia HD"
+          },
+          {
+            "title": "Record TV Bahia Itabuna FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110971.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Bahia Itabuna FHD"
+          },
+          {
+            "title": "Record TV Bahia Itabuna HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110972.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Bahia Itabuna HD"
+          },
+          {
+            "title": "Record TV Bahia SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1408.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Bahia SD"
+          },
+          {
+            "title": "Record TV Belém HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1090.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Belém HD"
+          },
+          {
+            "title": "Record TV Brasília HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/564.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Brasília HD"
+          },
+          {
+            "title": "Record TV Campos dos Goytacazes FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110973.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Campos dos Goytacazes FHD"
+          },
+          {
+            "title": "Record TV Campos dos Goytacazes HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110974.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Campos dos Goytacazes HD"
+          },
+          {
+            "title": "Record TV Ceara FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1102288.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Ceara FHD"
+          },
+          {
+            "title": "Record TV Ceara HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1102289.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Ceara HD"
+          },
+          {
+            "title": "Record TV Correio HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/638746.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Correio HD"
+          },
+          {
+            "title": "Record TV Curitiba FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110975.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Curitiba FHD"
+          },
+          {
+            "title": "Record TV Curitiba HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110976.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Curitiba HD"
+          },
+          {
+            "title": "Record TV Florianópolis FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110979.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Florianópolis FHD"
+          },
+          {
+            "title": "Record TV Florianópolis HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110980.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Florianópolis HD"
+          },
+          {
+            "title": "Record TV Fortaleza FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110983.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Fortaleza FHD"
+          },
+          {
+            "title": "Record TV Fortaleza HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110984.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Fortaleza HD"
+          },
+          {
+            "title": "Record TV Goias FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/587630.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Goias FHD"
+          },
+          {
+            "title": "Record TV Goias HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1094.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Goias HD"
+          },
+          {
+            "title": "Record TV Guaíba FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110985.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Guaíba FHD"
+          },
+          {
+            "title": "Record TV Guaíba HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110986.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Guaíba HD"
+          },
+          {
+            "title": "Record TV Manaus HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/567.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Manaus HD"
+          },
+          {
+            "title": "Record TV Manaus SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1049843.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Manaus SD"
+          },
+          {
+            "title": "Record TV Minas FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/568.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Minas FHD"
+          },
+          {
+            "title": "Record TV Minas HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/635287.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Minas HD"
+          },
+          {
+            "title": "Record TV Parana HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1445.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Parana HD"
+          },
+          {
+            "title": "Record TV Piaui HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1132480.m3u8",
+            "image": "http://yan.boatv.at/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Piaui HD"
+          },
+          {
+            "title": "Record TV Rio FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/649290.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Rio FHD"
+          },
+          {
+            "title": "Record TV Rio HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1409.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Rio HD"
+          },
+          {
+            "title": "Record TV Rio Preto FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110987.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Rio Preto FHD"
+          },
+          {
+            "title": "Record TV Rio Preto HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110988.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Rio Preto HD"
+          },
+          {
+            "title": "Record TV RS FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/570.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV RS FHD"
+          },
+          {
+            "title": "Record TV RS HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1383.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV RS HD"
+          },
+          {
+            "title": "Record TV RS SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/600465.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV RS SD"
+          },
+          {
+            "title": "Record TV Santos e Vale FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110989.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Santos e Vale FHD"
+          },
+          {
+            "title": "Record TV Santos e Vale HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110990.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Santos e Vale HD"
+          },
+          {
+            "title": "Record TV SC HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/615113.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV SC HD"
+          },
+          {
+            "title": "Record TV Tropical RN HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/638742.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Tropical RN HD"
+          },
+          {
+            "title": "Record TV Vitória FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110991.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Vitória FHD"
+          },
+          {
+            "title": "Record TV Vitória HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110992.m3u8",
+            "image": "http://canais.is/imgs/recordtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record TV Vitória HD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat_6",
+      "icon": "live-tv",
+      "label": "SBT",
+      "data": {
+        "type": "list",
+        "headline": "SBT",
+        "background": "#101010",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "fit"
+        },
+        "items": [
+          {
+            "title": "01 - SBT SP FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/577.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "01 - SBT SP FHD"
+          },
+          {
+            "title": "01 - SBT SP HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/578.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "01 - SBT SP HD"
+          },
+          {
+            "title": "01 - SBT SP SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/574.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "01 - SBT SP SD"
+          },
+          {
+            "title": "SBT AL HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/649897.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "SBT AL HD"
+          },
+          {
+            "title": "SBT BA HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/691456.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "SBT BA HD"
+          },
+          {
+            "title": "SBT CE HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/652002.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "SBT CE HD"
+          },
+          {
+            "title": "SBT DF HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/652469.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "SBT DF HD"
+          },
+          {
+            "title": "SBT GO HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/653148.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "SBT GO HD"
+          },
+          {
+            "title": "SBT GO HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/650914.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "SBT GO HD"
+          },
+          {
+            "title": "SBT MA HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/651292.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "SBT MA HD"
+          },
+          {
+            "title": "SBT MG FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/597931.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "SBT MG FHD"
+          },
+          {
+            "title": "SBT MG HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1415.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "SBT MG HD"
+          },
+          {
+            "title": "SBT PE FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/652887.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "SBT PE FHD"
+          },
+          {
+            "title": "SBT PE HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/650449.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "SBT PE HD"
+          },
+          {
+            "title": "SBT PI HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/652306.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "SBT PI HD"
+          },
+          {
+            "title": "SBT PI HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1384.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "SBT PI HD"
+          },
+          {
+            "title": "SBT PR HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142513.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "SBT PR HD"
+          },
+          {
+            "title": "SBT RJ FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142476.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "SBT RJ FHD"
+          },
+          {
+            "title": "SBT RJ HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1039805.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "SBT RJ HD"
+          },
+          {
+            "title": "SBT RN HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/651530.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "SBT RN HD"
+          },
+          {
+            "title": "SBT RS FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/576.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "SBT RS FHD"
+          },
+          {
+            "title": "SBT RS HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142477.m3u8",
+            "image": "http://canais.is/imgs/sbt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "SBT RS HD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat_7",
+      "icon": "live-tv",
+      "label": "Filmes e Séries",
+      "data": {
+        "type": "list",
+        "headline": "Filmes e Séries",
+        "background": "#101010",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "fit"
+        },
+        "items": [
+          {
+            "title": "A&E FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/451.m3u8",
+            "image": "http://canais.is/imgs/ae-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "A&E FHD"
+          },
+          {
+            "title": "A&E HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/452.m3u8",
+            "image": "http://canais.is/imgs/ae-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "A&E HD"
+          },
+          {
+            "title": "A&E SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/450.m3u8",
+            "image": "http://canais.is/imgs/ae-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "A&E SD"
+          },
+          {
+            "title": "AMC FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/454.m3u8",
+            "image": "http://canais.is/imgs/amc-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "AMC FHD"
+          },
+          {
+            "title": "AMC HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/455.m3u8",
+            "image": "http://canais.is/imgs/amc-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "AMC HD"
+          },
+          {
+            "title": "AMC SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/453.m3u8",
+            "image": "http://canais.is/imgs/amc-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "AMC SD"
+          },
+          {
+            "title": "AXN FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/457.m3u8",
+            "image": "http://canais.is/imgs/axn-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "AXN FHD"
+          },
+          {
+            "title": "AXN HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/458.m3u8",
+            "image": "http://canais.is/imgs/axn-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "AXN HD"
+          },
+          {
+            "title": "AXN SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/456.m3u8",
+            "image": "http://canais.is/imgs/axn-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "AXN SD"
+          },
+          {
+            "title": "Canal Brasil HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/404.m3u8",
+            "image": "http://canais.is/imgs/canalbrasil-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Canal Brasil HD"
+          },
+          {
+            "title": "Canal Sony FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/718.m3u8",
+            "image": "http://canais.is/imgs/sony-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Canal Sony FHD"
+          },
+          {
+            "title": "Canal Sony HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/406.m3u8",
+            "image": "http://canais.is/imgs/sony-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Canal Sony HD"
+          },
+          {
+            "title": "Canal Sony SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/405.m3u8",
+            "image": "http://canais.is/imgs/sony-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Canal Sony SD"
+          },
+          {
+            "title": "Cinemax FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/573995.m3u8",
+            "image": "http://canais.is/imgs/cinemax-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Cinemax FHD"
+          },
+          {
+            "title": "Cinemax HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/461.m3u8",
+            "image": "http://canais.is/imgs/cinemax-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Cinemax HD"
+          },
+          {
+            "title": "Cinemax SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/459.m3u8",
+            "image": "http://canais.is/imgs/cinemax-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Cinemax SD"
+          },
+          {
+            "title": "Lifetime FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/979.m3u8",
+            "image": "http://canais.is/imgs/lifetime-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Lifetime FHD"
+          },
+          {
+            "title": "Lifetime HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/607.m3u8",
+            "image": "http://canais.is/imgs/lifetime-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Lifetime HD"
+          },
+          {
+            "title": "Lifetime SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/606.m3u8",
+            "image": "http://canais.is/imgs/lifetime-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Lifetime SD"
+          },
+          {
+            "title": "Megapix FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/992.m3u8",
+            "image": "http://canais.is/imgs/megapix-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Megapix FHD"
+          },
+          {
+            "title": "Megapix HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/492.m3u8",
+            "image": "http://canais.is/imgs/megapix-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Megapix HD"
+          },
+          {
+            "title": "Megapix SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/490.m3u8",
+            "image": "http://canais.is/imgs/megapix-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Megapix SD"
+          },
+          {
+            "title": "Space FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/496.m3u8",
+            "image": "http://canais.is/imgs/space-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Space FHD"
+          },
+          {
+            "title": "Space HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/497.m3u8",
+            "image": "http://canais.is/imgs/space-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Space HD"
+          },
+          {
+            "title": "Space SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/495.m3u8",
+            "image": "http://canais.is/imgs/space-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Space SD"
+          },
+          {
+            "title": "Studio Universal FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1185.m3u8",
+            "image": "http://canais.is/imgs/studiouniversal-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Studio Universal FHD"
+          },
+          {
+            "title": "Studio Universal HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/500.m3u8",
+            "image": "http://canais.is/imgs/studiouniversal-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Studio Universal HD"
+          },
+          {
+            "title": "Studio Universal SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1184.m3u8",
+            "image": "http://canais.is/imgs/studiouniversal-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Studio Universal SD"
+          },
+          {
+            "title": "TCM SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/501.m3u8",
+            "image": "http://canais.is/imgs/tcm-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "TCM SD"
+          },
+          {
+            "title": "TNT FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/521.m3u8",
+            "image": "http://canais.is/imgs/tnt.png",
+            "imageFiller": "fit",
+            "playerLabel": "TNT FHD"
+          },
+          {
+            "title": "TNT HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/522.m3u8",
+            "image": "http://canais.is/imgs/tnt.png",
+            "imageFiller": "fit",
+            "playerLabel": "TNT HD"
+          },
+          {
+            "title": "TNT Novelas FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/443.m3u8",
+            "image": "http://canais.is/imgs/tntnovelas-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "TNT Novelas FHD"
+          },
+          {
+            "title": "TNT Novelas HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/444.m3u8",
+            "image": "http://canais.is/imgs/tntnovelas-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "TNT Novelas HD"
+          },
+          {
+            "title": "TNT Novelas SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/442.m3u8",
+            "image": "http://canais.is/imgs/tntnovelas-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "TNT Novelas SD"
+          },
+          {
+            "title": "TNT SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/520.m3u8",
+            "image": "http://canais.is/imgs/tnt.png",
+            "imageFiller": "fit",
+            "playerLabel": "TNT SD"
+          },
+          {
+            "title": "TNT Séries FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1232.m3u8",
+            "image": "http://canais.is/imgs/tntseries-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "TNT Séries FHD"
+          },
+          {
+            "title": "TNT Séries HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/524.m3u8",
+            "image": "http://canais.is/imgs/tntseries-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "TNT Séries HD"
+          },
+          {
+            "title": "TNT Séries SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/523.m3u8",
+            "image": "http://canais.is/imgs/tntseries-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "TNT Séries SD"
+          },
+          {
+            "title": "Universal Premium HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/642495.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Universal_Reality.svg/2560px-Universal_Reality.svg.png",
+            "imageFiller": "fit",
+            "playerLabel": "Universal Premium HD"
+          },
+          {
+            "title": "Universal Reality FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1123800.m3u8",
+            "image": "http://yan.boatv.at/imgs/universalreality-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Universal Reality FHD"
+          },
+          {
+            "title": "Universal Reality HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/643328.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Universal_Reality.svg/2560px-Universal_Reality.svg.png",
+            "imageFiller": "fit",
+            "playerLabel": "Universal Reality HD"
+          },
+          {
+            "title": "Universal TV FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1344.m3u8",
+            "image": "http://canais.is/imgs/universal-tv.png",
+            "imageFiller": "fit",
+            "playerLabel": "Universal TV FHD"
+          },
+          {
+            "title": "Universal TV HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/527.m3u8",
+            "image": "http://canais.is/imgs/universal-tv.png",
+            "imageFiller": "fit",
+            "playerLabel": "Universal TV HD"
+          },
+          {
+            "title": "Universal TV SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/526.m3u8",
+            "image": "http://canais.is/imgs/universal-tv.png",
+            "imageFiller": "fit",
+            "playerLabel": "Universal TV SD"
+          },
+          {
+            "title": "USA Network FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1189.m3u8",
+            "image": "http://www.fontedoscanais.com/logos/canais/usa.png",
+            "imageFiller": "fit",
+            "playerLabel": "USA Network FHD"
+          },
+          {
+            "title": "USA Network HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/529.m3u8",
+            "image": "http://www.fontedoscanais.com/logos/canais/usa.png",
+            "imageFiller": "fit",
+            "playerLabel": "USA Network HD"
+          },
+          {
+            "title": "USA Network SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/528.m3u8",
+            "image": "http://www.fontedoscanais.com/logos/canais/usa.png",
+            "imageFiller": "fit",
+            "playerLabel": "USA Network SD"
+          },
+          {
+            "title": "Warner Channel FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1357.m3u8",
+            "image": "http://canais.is/imgs/warner-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Warner Channel FHD"
+          },
+          {
+            "title": "Warner Channel HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1359.m3u8",
+            "image": "http://canais.is/imgs/warner-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Warner Channel HD"
+          },
+          {
+            "title": "Warner Channel SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/530.m3u8",
+            "image": "http://canais.is/imgs/warner-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Warner Channel SD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat_8",
+      "icon": "live-tv",
+      "label": "Infantil",
+      "data": {
+        "type": "list",
+        "headline": "Infantil",
+        "background": "#101010",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "fit"
+        },
+        "items": [
+          {
+            "title": "Adut Swim FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/399.m3u8",
+            "image": "https://pbs.twimg.com/media/F9w9YPkWwAAvInS.jpg",
+            "imageFiller": "fit",
+            "playerLabel": "Adut Swim FHD"
+          },
+          {
+            "title": "Adut Swim HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1243.m3u8",
+            "image": "https://pbs.twimg.com/media/F9w9YPkWwAAvInS.jpg",
+            "imageFiller": "fit",
+            "playerLabel": "Adut Swim HD"
+          },
+          {
+            "title": "Box Kids HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1103059.m3u8",
+            "image": "https://boxbrazil.tv.br/assets/images/pages/boxKids/images/imgTitle.png",
+            "imageFiller": "fit",
+            "playerLabel": "Box Kids HD"
+          },
+          {
+            "title": "Cartoon Network FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/724.m3u8",
+            "image": "http://canais.is/imgs/cartoon-v1.png",
+            "imageFiller": "fit",
+            "playerLabel": "Cartoon Network FHD"
+          },
+          {
+            "title": "Cartoon Network HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/381.m3u8",
+            "image": "http://canais.is/imgs/cartoon-v1.png",
+            "imageFiller": "fit",
+            "playerLabel": "Cartoon Network HD"
+          },
+          {
+            "title": "Cartoon Network SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/380.m3u8",
+            "image": "http://canais.is/imgs/cartoon-v1.png",
+            "imageFiller": "fit",
+            "playerLabel": "Cartoon Network SD"
+          },
+          {
+            "title": "Cartoonito FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/383.m3u8",
+            "image": "http://canais.is/imgs/cartoonito-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Cartoonito FHD"
+          },
+          {
+            "title": "Cartoonito HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/384.m3u8",
+            "image": "http://canais.is/imgs/cartoonito-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Cartoonito HD"
+          },
+          {
+            "title": "Cartoonito SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/382.m3u8",
+            "image": "http://canais.is/imgs/cartoonito-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Cartoonito SD"
+          },
+          {
+            "title": "Discovery Kids FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/768.m3u8",
+            "image": "http://canais.is/imgs/discoverykids-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery Kids FHD"
+          },
+          {
+            "title": "Discovery Kids HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/386.m3u8",
+            "image": "http://canais.is/imgs/discoverykids-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery Kids HD"
+          },
+          {
+            "title": "Discovery Kids SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/385.m3u8",
+            "image": "http://canais.is/imgs/discoverykids-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery Kids SD"
+          },
+          {
+            "title": "DumDum",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/398.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/DumDum_logo.svg/2048px-DumDum_logo.svg.png",
+            "imageFiller": "fit",
+            "playerLabel": "DumDum"
+          },
+          {
+            "title": "Gloob FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/911.m3u8",
+            "image": "http://canais.is/imgs/gloob-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Gloob FHD"
+          },
+          {
+            "title": "Gloob HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/389.m3u8",
+            "image": "http://canais.is/imgs/gloob-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Gloob HD"
+          },
+          {
+            "title": "Gloob SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/387.m3u8",
+            "image": "http://canais.is/imgs/gloob-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Gloob SD"
+          },
+          {
+            "title": "Gloobinho FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/390.m3u8",
+            "image": "http://canais.is/imgs/gloob-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Gloobinho FHD"
+          },
+          {
+            "title": "Gloobinho HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/391.m3u8",
+            "image": "http://canais.is/imgs/gloob-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Gloobinho HD"
+          },
+          {
+            "title": "Nickelodeon Classico",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1136296.m3u8",
+            "image": "https://images.pluto.tv/channels/6824ce10c5d53e1351ceb8d1/logo.png",
+            "imageFiller": "fit",
+            "playerLabel": "Nickelodeon Classico"
+          },
+          {
+            "title": "Nickelodeon Teen",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1136295.m3u8",
+            "image": "https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/logo.png",
+            "imageFiller": "fit",
+            "playerLabel": "Nickelodeon Teen"
+          },
+          {
+            "title": "Nickelodeon Toons",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1136297.m3u8",
+            "image": "https://images.pluto.tv/channels/645951c0e94c38000802d2cb/logo.png",
+            "imageFiller": "fit",
+            "playerLabel": "Nickelodeon Toons"
+          },
+          {
+            "title": "Tooncast FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1236.m3u8",
+            "image": "http://canais.is/imgs/tooncast-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Tooncast FHD"
+          },
+          {
+            "title": "Tooncast SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/396.m3u8",
+            "image": "http://canais.is/imgs/tooncast-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Tooncast SD"
+          },
+          {
+            "title": "TV Rá Tim Bum SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/397.m3u8",
+            "image": "http://canais.is/imgs/ratimbum-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "TV Rá Tim Bum SD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat_9",
+      "icon": "live-tv",
+      "label": "Noticias",
+      "data": {
+        "type": "list",
+        "headline": "Noticias",
+        "background": "#101010",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "fit"
+        },
+        "items": [
+          {
+            "title": "Al Jazeera Arabic HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/541.m3u8",
+            "image": "http://canais.is/imgs/aljazeera-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Al Jazeera Arabic HD"
+          },
+          {
+            "title": "Al Jazeera English HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/542.m3u8",
+            "image": "http://canais.is/imgs/aljazeera-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Al Jazeera English HD"
+          },
+          {
+            "title": "Band News FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/693.m3u8",
+            "image": "http://canais.is/imgs/bandnews-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band News FHD"
+          },
+          {
+            "title": "Band News HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/544.m3u8",
+            "image": "http://canais.is/imgs/bandnews-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band News HD"
+          },
+          {
+            "title": "Band News SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/543.m3u8",
+            "image": "http://canais.is/imgs/bandnews-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band News SD"
+          },
+          {
+            "title": "Canale 7 Itália SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/545.m3u8",
+            "image": "http://canais.is/imgs/canale7-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Canale 7 Itália SD"
+          },
+          {
+            "title": "CNN Brasil FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/547.m3u8",
+            "image": "http://canais.is/imgs/cnn-v2.png",
+            "imageFiller": "fit",
+            "playerLabel": "CNN Brasil FHD"
+          },
+          {
+            "title": "CNN Brasil HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/548.m3u8",
+            "image": "http://canais.is/imgs/cnn-v2.png",
+            "imageFiller": "fit",
+            "playerLabel": "CNN Brasil HD"
+          },
+          {
+            "title": "CNN Brasil SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/546.m3u8",
+            "image": "http://canais.is/imgs/cnn-v2.png",
+            "imageFiller": "fit",
+            "playerLabel": "CNN Brasil SD"
+          },
+          {
+            "title": "CNN Espanhol HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/742.m3u8",
+            "image": "https://w7.pngwing.com/pngs/986/942/png-transparent-cnn-en-espanol-hd-logo-thumbnail.png",
+            "imageFiller": "fit",
+            "playerLabel": "CNN Espanhol HD"
+          },
+          {
+            "title": "CNN International HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/549.m3u8",
+            "image": "http://canais.is/imgs/cnninternacional-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "CNN International HD"
+          },
+          {
+            "title": "CNN Money HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/658161.m3u8",
+            "image": "http://canais.is/imgs/cnn-v2.png",
+            "imageFiller": "fit",
+            "playerLabel": "CNN Money HD"
+          },
+          {
+            "title": "Globo News FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/551.m3u8",
+            "image": "http://canais.is/imgs/globonews-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Globo News FHD"
+          },
+          {
+            "title": "Globo News HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/552.m3u8",
+            "image": "http://canais.is/imgs/globonews-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Globo News HD"
+          },
+          {
+            "title": "Globo News SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/550.m3u8",
+            "image": "http://canais.is/imgs/globonews-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Globo News SD"
+          },
+          {
+            "title": "Jovem Pan News FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/573931.m3u8",
+            "image": "http://canais.is/imgs/jovempannews-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Jovem Pan News FHD"
+          },
+          {
+            "title": "Jovem Pan News HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/565982.m3u8",
+            "image": "http://canais.is/imgs/jovempannews-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Jovem Pan News HD"
+          },
+          {
+            "title": "Record News FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1100.m3u8",
+            "image": "http://canais.is/imgs/recordnews-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record News FHD"
+          },
+          {
+            "title": "Record News HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/556.m3u8",
+            "image": "http://canais.is/imgs/recordnews-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record News HD"
+          },
+          {
+            "title": "Record News SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/555.m3u8",
+            "image": "http://canais.is/imgs/recordnews-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Record News SD"
+          },
+          {
+            "title": "SBT News FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1127394.m3u8",
+            "image": "http://yan.boatv.at/ss/sbtnews-channel-min.webp",
+            "imageFiller": "fit",
+            "playerLabel": "SBT News FHD"
+          },
+          {
+            "title": "SBT News HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1127393.m3u8",
+            "image": "http://yan.boatv.at/ss/sbtnews-channel-min.webp",
+            "imageFiller": "fit",
+            "playerLabel": "SBT News HD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat_10",
+      "icon": "live-tv",
+      "label": "Documentários",
+      "data": {
+        "type": "list",
+        "headline": "Documentários",
+        "background": "#101010",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "fit"
+        },
+        "items": [
+          {
+            "title": "Animal Planet FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/583.m3u8",
+            "image": "http://canais.is/imgs/animalplanet-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Animal Planet FHD"
+          },
+          {
+            "title": "Animal Planet HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/584.m3u8",
+            "image": "http://canais.is/imgs/animalplanet-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Animal Planet HD"
+          },
+          {
+            "title": "Animal Planet SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/582.m3u8",
+            "image": "http://canais.is/imgs/animalplanet-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Animal Planet SD"
+          },
+          {
+            "title": "Arte 1 FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/679.m3u8",
+            "image": "http://canais.is/imgs/arte1-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Arte 1 FHD"
+          },
+          {
+            "title": "Arte 1 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/400.m3u8",
+            "image": "http://canais.is/imgs/arte1-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Arte 1 HD"
+          },
+          {
+            "title": "Discovery Channel FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/586.m3u8",
+            "image": "http://canais.is/imgs/discovery-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery Channel FHD"
+          },
+          {
+            "title": "Discovery Channel HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/587.m3u8",
+            "image": "http://canais.is/imgs/discovery-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery Channel HD"
+          },
+          {
+            "title": "Discovery Channel SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/585.m3u8",
+            "image": "http://canais.is/imgs/discovery-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery Channel SD"
+          },
+          {
+            "title": "Discovery H&H FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/415.m3u8",
+            "image": "http://canais.is/imgs/discoveryhomeandhealth-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery H&H FHD"
+          },
+          {
+            "title": "Discovery H&H HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/416.m3u8",
+            "image": "http://canais.is/imgs/discoveryhomeandhealth-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery H&H HD"
+          },
+          {
+            "title": "Discovery H&H SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/414.m3u8",
+            "image": "http://canais.is/imgs/discoveryhomeandhealth-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery H&H SD"
+          },
+          {
+            "title": "Discovery Science FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/588.m3u8",
+            "image": "http://canais.is/imgs/discoveryscience-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery Science FHD"
+          },
+          {
+            "title": "Discovery Science HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/589.m3u8",
+            "image": "http://canais.is/imgs/discoveryscience-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery Science HD"
+          },
+          {
+            "title": "Discovery Science SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/771.m3u8",
+            "image": "http://canais.is/imgs/discoveryscience-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery Science SD"
+          },
+          {
+            "title": "Discovery Theater FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/591.m3u8",
+            "image": "http://canais.is/imgs/discoverytheater-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery Theater FHD"
+          },
+          {
+            "title": "Discovery Theater HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/592.m3u8",
+            "image": "http://canais.is/imgs/discoverytheater-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery Theater HD"
+          },
+          {
+            "title": "Discovery Theater SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/590.m3u8",
+            "image": "http://canais.is/imgs/discoverytheater-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery Theater SD"
+          },
+          {
+            "title": "Discovery Turbo FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/594.m3u8",
+            "image": "http://canais.is/imgs/discoveryturbo-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery Turbo FHD"
+          },
+          {
+            "title": "Discovery Turbo HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/595.m3u8",
+            "image": "http://canais.is/imgs/discoveryturbo-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery Turbo HD"
+          },
+          {
+            "title": "Discovery Turbo SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/593.m3u8",
+            "image": "http://canais.is/imgs/discoveryturbo-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery Turbo SD"
+          },
+          {
+            "title": "Discovery World FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/596.m3u8",
+            "image": "http://canais.is/imgs/discoveryworld-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery World FHD"
+          },
+          {
+            "title": "Discovery World HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/597.m3u8",
+            "image": "http://canais.is/imgs/discoveryworld-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery World HD"
+          },
+          {
+            "title": "Discovery World SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/783.m3u8",
+            "image": "http://canais.is/imgs/discoveryworld-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery World SD"
+          },
+          {
+            "title": "History 2 FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/957.m3u8",
+            "image": "http://canais.is/imgs/history2-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "History 2 FHD"
+          },
+          {
+            "title": "History 2 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/601.m3u8",
+            "image": "http://canais.is/imgs/history2-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "History 2 HD"
+          },
+          {
+            "title": "History 2 SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/600.m3u8",
+            "image": "http://canais.is/imgs/history2-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "History 2 SD"
+          },
+          {
+            "title": "History FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/602.m3u8",
+            "image": "http://canais.is/imgs/history-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "History FHD"
+          },
+          {
+            "title": "History HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/603.m3u8",
+            "image": "http://canais.is/imgs/history-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "History HD"
+          },
+          {
+            "title": "History SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/599.m3u8",
+            "image": "http://canais.is/imgs/history-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "History SD"
+          },
+          {
+            "title": "ID - Investigação Discovery FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/975.m3u8",
+            "image": "http://canais.is/imgs/ID-discovery-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "ID - Investigação Discovery FHD"
+          },
+          {
+            "title": "ID - Investigação Discovery HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/605.m3u8",
+            "image": "http://canais.is/imgs/ID-discovery-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "ID - Investigação Discovery HD"
+          },
+          {
+            "title": "ID - Investigação Discovery SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/604.m3u8",
+            "image": "http://canais.is/imgs/ID-discovery-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "ID - Investigação Discovery SD"
+          },
+          {
+            "title": "Travel Box FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/661783.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/TravelBoxBrazillogoatualizado.png/1200px-TravelBoxBrazillogoatualizado.png",
+            "imageFiller": "fit",
+            "playerLabel": "Travel Box FHD"
+          },
+          {
+            "title": "Travel Box HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/661372.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/TravelBoxBrazillogoatualizado.png/1200px-TravelBoxBrazillogoatualizado.png",
+            "imageFiller": "fit",
+            "playerLabel": "Travel Box HD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat_11",
+      "icon": "live-tv",
+      "label": "4K",
+      "data": {
+        "type": "list",
+        "headline": "4K",
+        "background": "#101010",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "fit"
+        },
+        "items": [
+          {
+            "title": "Animal Planet UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142638.m3u8",
+            "image": "http://canais.is/imgs/animalplanet-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Animal Planet UHD"
+          },
+          {
+            "title": "Band SP UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142571.m3u8",
+            "image": "http://canais.is/imgs/band-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band SP UHD"
+          },
+          {
+            "title": "BAND SPORTS UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1510.m3u8",
+            "image": "http://canais.is/imgs/band-sports.png",
+            "imageFiller": "fit",
+            "playerLabel": "BAND SPORTS UHD"
+          },
+          {
+            "title": "CNN BRASIL UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1511.m3u8",
+            "image": "http://canais.is/imgs/cnn-v2.png",
+            "imageFiller": "fit",
+            "playerLabel": "CNN BRASIL UHD"
+          },
+          {
+            "title": "Combate UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/749.m3u8",
+            "image": "http://canais.is/imgs/combate.png",
+            "imageFiller": "fit",
+            "playerLabel": "Combate UHD"
+          },
+          {
+            "title": "Discovery Channel UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142640.m3u8",
+            "image": "http://playfacil.net:80/images/aa5caa446da40389dde22c220087b219.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery Channel UHD"
+          },
+          {
+            "title": "Discovery Turbo UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142641.m3u8",
+            "image": "http://canais.is/imgs/discoveryturbo-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Discovery Turbo UHD"
+          },
+          {
+            "title": "ESPN 1 UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1515.m3u8",
+            "image": "http://canais.is/imgs/espn-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 1 UHD"
+          },
+          {
+            "title": "ESPN 2 UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1512.m3u8",
+            "image": "http://canais.is/imgs/espn2.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 2 UHD"
+          },
+          {
+            "title": "ESPN 3 UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1513.m3u8",
+            "image": "http://canais.is/imgs/espn3.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 3 UHD"
+          },
+          {
+            "title": "ESPN 4 UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1514.m3u8",
+            "image": "http://canais.is/imgs/espn4.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 4 UHD"
+          },
+          {
+            "title": "Globo Brasília UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142643.m3u8",
+            "image": "http://www.fontedoscanais.com/logos/canais/globo.png",
+            "imageFiller": "fit",
+            "playerLabel": "Globo Brasília UHD"
+          },
+          {
+            "title": "Globo Minas BH 4K",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/599574.m3u8",
+            "image": "http://canais.is/imgs/minas-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Globo Minas BH 4K"
+          },
+          {
+            "title": "Globo RBS TV Porto Alegre 4K",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/599576.m3u8",
+            "image": "http://canais.is/imgs/rbstv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Globo RBS TV Porto Alegre 4K"
+          },
+          {
+            "title": "Globo RJ UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1517.m3u8",
+            "image": "http://canais.is/imgs/rj-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Globo RJ UHD"
+          },
+          {
+            "title": "Globo SP UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1516.m3u8",
+            "image": "http://canais.is/imgs/globosp-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Globo SP UHD"
+          },
+          {
+            "title": "HBO Mundi UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142661.m3u8",
+            "image": "http://canais.is/imgs/hbomundi-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO Mundi UHD"
+          },
+          {
+            "title": "History 2 UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142667.m3u8",
+            "image": "http://canais.is/imgs/history2-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "History 2 UHD"
+          },
+          {
+            "title": "History UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142668.m3u8",
+            "image": "http://canais.is/imgs/history-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "History UHD"
+          },
+          {
+            "title": "Megapix UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142669.m3u8",
+            "image": "http://canais.is/imgs/megapix-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Megapix UHD"
+          },
+          {
+            "title": "Premiere Clubes UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142672.m3u8",
+            "image": "http://canais.is/imgs/premiere.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere Clubes UHD"
+          },
+          {
+            "title": "SporTV 2 UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1524.m3u8",
+            "image": "http://canais.is/imgs/sportv-2.png",
+            "imageFiller": "fit",
+            "playerLabel": "SporTV 2 UHD"
+          },
+          {
+            "title": "SporTV 3 UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1525.m3u8",
+            "image": "http://canais.is/imgs/sportv-3.png",
+            "imageFiller": "fit",
+            "playerLabel": "SporTV 3 UHD"
+          },
+          {
+            "title": "SPORTV UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1523.m3u8",
+            "image": "http://canais.is/imgs/sportv.png",
+            "imageFiller": "fit",
+            "playerLabel": "SPORTV UHD"
+          },
+          {
+            "title": "Telecine Action UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1530.m3u8",
+            "image": "http://canais.is/imgs/telecine-action.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Action UHD"
+          },
+          {
+            "title": "Telecine Cult UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142677.m3u8",
+            "image": "http://canais.is/imgs/telecine-cult.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Cult UHD"
+          },
+          {
+            "title": "Telecine Fun UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142678.m3u8",
+            "image": "http://canais.is/imgs/telecine-fun.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Fun UHD"
+          },
+          {
+            "title": "Telecine Pipoca UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1529.m3u8",
+            "image": "http://canais.is/imgs/telecine-pipoca.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Pipoca UHD"
+          },
+          {
+            "title": "Telecine Premium UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1528.m3u8",
+            "image": "http://canais.is/imgs/telecine-premium.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Premium UHD"
+          },
+          {
+            "title": "Telecine Touch UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142681.m3u8",
+            "image": "http://canais.is/imgs/telecine-touch.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Touch UHD"
+          },
+          {
+            "title": "TLC UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142682.m3u8",
+            "image": "http://canais.is/imgs/tlc-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "TLC UHD"
+          },
+          {
+            "title": "TNT UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1527.m3u8",
+            "image": "http://canais.is/imgs/tnt.png",
+            "imageFiller": "fit",
+            "playerLabel": "TNT UHD"
+          },
+          {
+            "title": "Warner Channel UHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1358.m3u8",
+            "image": "http://canais.is/imgs/warner-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Warner Channel UHD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat_12",
+      "icon": "live-tv",
+      "label": "Esportes",
+      "data": {
+        "type": "list",
+        "headline": "Esportes",
+        "background": "#101010",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "fit"
+        },
+        "items": [
+          {
+            "title": "Band Sports FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/615.m3u8",
+            "image": "http://canais.is/imgs/band-sports.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band Sports FHD"
+          },
+          {
+            "title": "Band Sports HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/616.m3u8",
+            "image": "http://canais.is/imgs/band-sports.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band Sports HD"
+          },
+          {
+            "title": "Band Sports SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/614.m3u8",
+            "image": "http://canais.is/imgs/band-sports.png",
+            "imageFiller": "fit",
+            "playerLabel": "Band Sports SD"
+          },
+          {
+            "title": "Copinha Paulistão 01",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/784876.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/pt/8/87/Copinha-2025.png?20241228134327",
+            "imageFiller": "fit",
+            "playerLabel": "Copinha Paulistão 01"
+          },
+          {
+            "title": "Copinha Paulistão 02",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/784877.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/pt/8/87/Copinha-2025.png?20241228134327",
+            "imageFiller": "fit",
+            "playerLabel": "Copinha Paulistão 02"
+          },
+          {
+            "title": "Copinha Paulistão 03",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/784878.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/pt/8/87/Copinha-2025.png?20241228134327",
+            "imageFiller": "fit",
+            "playerLabel": "Copinha Paulistão 03"
+          },
+          {
+            "title": "Copinha Paulistão 04",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/784879.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/pt/8/87/Copinha-2025.png?20241228134327",
+            "imageFiller": "fit",
+            "playerLabel": "Copinha Paulistão 04"
+          },
+          {
+            "title": "Copinha Paulistão 05",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/784880.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/pt/8/87/Copinha-2025.png?20241228134327",
+            "imageFiller": "fit",
+            "playerLabel": "Copinha Paulistão 05"
+          },
+          {
+            "title": "Fish TV FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142581.m3u8",
+            "image": "http://canais.is/imgs/fishtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Fish TV FHD"
+          },
+          {
+            "title": "Fish TV HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/421.m3u8",
+            "image": "http://canais.is/imgs/fishtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Fish TV HD"
+          },
+          {
+            "title": "Fish TV SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/420.m3u8",
+            "image": "http://canais.is/imgs/fishtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Fish TV SD"
+          },
+          {
+            "title": "GE TV HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110970.m3u8",
+            "image": "https://static.wikia.nocookie.net/logopedia/images/5/5d/Ge.globo_2020_alternative.svg/revision/latest/scale-to-width-down/250?cb=20201017122930",
+            "imageFiller": "fit",
+            "playerLabel": "GE TV HD"
+          },
+          {
+            "title": "NSports FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/580761.m3u8",
+            "image": "https://theme.zdassets.com/theme_assets/9997939/6da88b1037ae2380986efb0296b9714ad4bf2c18.png",
+            "imageFiller": "fit",
+            "playerLabel": "NSports FHD"
+          },
+          {
+            "title": "NSports HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/580760.m3u8",
+            "image": "https://theme.zdassets.com/theme_assets/9997939/6da88b1037ae2380986efb0296b9714ad4bf2c18.png",
+            "imageFiller": "fit",
+            "playerLabel": "NSports HD"
+          },
+          {
+            "title": "OFF FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/646.m3u8",
+            "image": "http://canais.is/imgs/off-canal.png",
+            "imageFiller": "fit",
+            "playerLabel": "OFF FHD"
+          },
+          {
+            "title": "OFF HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142509.m3u8",
+            "image": "http://canais.is/imgs/off-canal.png",
+            "imageFiller": "fit",
+            "playerLabel": "OFF HD"
+          },
+          {
+            "title": "OFF SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/645.m3u8",
+            "image": "http://canais.is/imgs/off-canal.png",
+            "imageFiller": "fit",
+            "playerLabel": "OFF SD"
+          },
+          {
+            "title": "Santos FC (Eventos)",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1055183.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Santos_Logo.png",
+            "imageFiller": "fit",
+            "playerLabel": "Santos FC (Eventos)"
+          },
+          {
+            "title": "TNT Sports FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1146021.m3u8",
+            "image": "https://yt3.googleusercontent.com/LsMejcvY6MC4kH5HASIlE5UEEmdszstpFHV8-8x9Hv1dzypYD2gvYKnyDxvUSA5xRnHwGtMRwg=s900-c-k-c0x00ffffff-no-rj",
+            "imageFiller": "fit",
+            "playerLabel": "TNT Sports FHD"
+          },
+          {
+            "title": "TNT Sports HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1146022.m3u8",
+            "image": "https://yt3.googleusercontent.com/LsMejcvY6MC4kH5HASIlE5UEEmdszstpFHV8-8x9Hv1dzypYD2gvYKnyDxvUSA5xRnHwGtMRwg=s900-c-k-c0x00ffffff-no-rj",
+            "imageFiller": "fit",
+            "playerLabel": "TNT Sports HD"
+          },
+          {
+            "title": "TNT Sports SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1146023.m3u8",
+            "image": "https://yt3.googleusercontent.com/LsMejcvY6MC4kH5HASIlE5UEEmdszstpFHV8-8x9Hv1dzypYD2gvYKnyDxvUSA5xRnHwGtMRwg=s900-c-k-c0x00ffffff-no-rj",
+            "imageFiller": "fit",
+            "playerLabel": "TNT Sports SD"
+          },
+          {
+            "title": "TVE Bahia HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1129972.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/TVE_Bahia_logo_%282022%29.svg/1200px-TVE_Bahia_logo_%282022%29.svg.png",
+            "imageFiller": "fit",
+            "playerLabel": "TVE Bahia HD"
+          },
+          {
+            "title": "TVE Bahia SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1129971.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/TVE_Bahia_logo_%282022%29.svg/1200px-TVE_Bahia_logo_%282022%29.svg.png",
+            "imageFiller": "fit",
+            "playerLabel": "TVE Bahia SD"
+          },
+          {
+            "title": "Woohoo FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1360.m3u8",
+            "image": "http://canais.is/imgs/woohoo-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Woohoo FHD"
+          },
+          {
+            "title": "Woohoo HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/449.m3u8",
+            "image": "http://canais.is/imgs/woohoo-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Woohoo HD"
+          },
+          {
+            "title": "Woohoo SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/448.m3u8",
+            "image": "http://canais.is/imgs/woohoo-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Woohoo SD"
+          },
+          {
+            "title": "X Sports FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112373.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/pt/b/b1/X-sports.png",
+            "imageFiller": "fit",
+            "playerLabel": "X Sports FHD"
+          },
+          {
+            "title": "X Sports HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1112374.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/pt/b/b1/X-sports.png",
+            "imageFiller": "fit",
+            "playerLabel": "X Sports HD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat_13",
+      "icon": "live-tv",
+      "label": "PPV Esportes",
+      "data": {
+        "type": "list",
+        "headline": "PPV Esportes",
+        "background": "#101010",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "fit"
+        },
+        "items": [
+          {
+            "title": "Barça One TV",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/638731.m3u8",
+            "image": "https://pbs.twimg.com/profile_images/1458394072092233728/sdNh8z5H_400x400.jpg",
+            "imageFiller": "fit",
+            "playerLabel": "Barça One TV"
+          },
+          {
+            "title": "Brasileirão Série C 01 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/591617.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/pt/b/ba/Campeonato_Brasileiro_de_Futebol_de_2022_-_S%C3%A9rie_C.png",
+            "imageFiller": "fit",
+            "playerLabel": "Brasileirão Série C 01 HD"
+          },
+          {
+            "title": "Brasileirão Série D 01 (Eventos)",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1108307.m3u8",
+            "image": "https://cdn-icons-png.flaticon.com/512/195/195545.png",
+            "imageFiller": "fit",
+            "playerLabel": "Brasileirão Série D 01 (Eventos)"
+          },
+          {
+            "title": "Brasileirão Série D 02 (Eventos)",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1108308.m3u8",
+            "image": "https://cdn-icons-png.flaticon.com/512/195/195545.png",
+            "imageFiller": "fit",
+            "playerLabel": "Brasileirão Série D 02 (Eventos)"
+          },
+          {
+            "title": "Brasileirão Série D 03 (Eventos)",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1108309.m3u8",
+            "image": "https://cdn-icons-png.flaticon.com/512/195/195545.png",
+            "imageFiller": "fit",
+            "playerLabel": "Brasileirão Série D 03 (Eventos)"
+          },
+          {
+            "title": "Brasileirão Série D 04 (Eventos)",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1108310.m3u8",
+            "image": "https://cdn-icons-png.flaticon.com/512/195/195545.png",
+            "imageFiller": "fit",
+            "playerLabel": "Brasileirão Série D 04 (Eventos)"
+          },
+          {
+            "title": "Canal Goat 01",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/565361.m3u8",
+            "image": "https://media.licdn.com/dms/image/v2/D4D0BAQHsA5n06uD8lg/company-logo_200_200/company-logo_200_200/0/1724261816175/canalgoatbr_logo?e=2147483647&v=beta&t=dfxEukxJJeE3n5kqMFqLgcWoRFEK60Eq-3GhUkGRLIg",
+            "imageFiller": "fit",
+            "playerLabel": "Canal Goat 01"
+          },
+          {
+            "title": "Canal Goat 01 [ALT]",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/602879.m3u8",
+            "image": "https://media.licdn.com/dms/image/v2/D4D0BAQHsA5n06uD8lg/company-logo_200_200/company-logo_200_200/0/1724261816175/canalgoatbr_logo?e=2147483647&v=beta&t=dfxEukxJJeE3n5kqMFqLgcWoRFEK60Eq-3GhUkGRLIg",
+            "imageFiller": "fit",
+            "playerLabel": "Canal Goat 01 [ALT]"
+          },
+          {
+            "title": "Canal Goat 02",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/565362.m3u8",
+            "image": "https://media.licdn.com/dms/image/v2/D4D0BAQHsA5n06uD8lg/company-logo_200_200/company-logo_200_200/0/1724261816175/canalgoatbr_logo?e=2147483647&v=beta&t=dfxEukxJJeE3n5kqMFqLgcWoRFEK60Eq-3GhUkGRLIg",
+            "imageFiller": "fit",
+            "playerLabel": "Canal Goat 02"
+          },
+          {
+            "title": "Canal Goat 03",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/565363.m3u8",
+            "image": "https://media.licdn.com/dms/image/v2/D4D0BAQHsA5n06uD8lg/company-logo_200_200/company-logo_200_200/0/1724261816175/canalgoatbr_logo?e=2147483647&v=beta&t=dfxEukxJJeE3n5kqMFqLgcWoRFEK60Eq-3GhUkGRLIg",
+            "imageFiller": "fit",
+            "playerLabel": "Canal Goat 03"
+          },
+          {
+            "title": "Canal Goat 04",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/602878.m3u8",
+            "image": "https://media.licdn.com/dms/image/v2/D4D0BAQHsA5n06uD8lg/company-logo_200_200/company-logo_200_200/0/1724261816175/canalgoatbr_logo?e=2147483647&v=beta&t=dfxEukxJJeE3n5kqMFqLgcWoRFEK60Eq-3GhUkGRLIg",
+            "imageFiller": "fit",
+            "playerLabel": "Canal Goat 04"
+          },
+          {
+            "title": "DAZN 1 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/612360.m3u8",
+            "image": "http://www.fontedoscanais.com/logos/canais/dazn.png",
+            "imageFiller": "fit",
+            "playerLabel": "DAZN 1 HD"
+          },
+          {
+            "title": "DAZN 2 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/612361.m3u8",
+            "image": "http://www.fontedoscanais.com/logos/canais/dazn.png",
+            "imageFiller": "fit",
+            "playerLabel": "DAZN 2 HD"
+          },
+          {
+            "title": "DAZN 3 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/612362.m3u8",
+            "image": "http://www.fontedoscanais.com/logos/canais/dazn.png",
+            "imageFiller": "fit",
+            "playerLabel": "DAZN 3 HD"
+          },
+          {
+            "title": "Desimpedidos TV 01",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1103064.m3u8",
+            "image": "https://i.imgur.com/81T323O.jpeg",
+            "imageFiller": "fit",
+            "playerLabel": "Desimpedidos TV 01"
+          },
+          {
+            "title": "Desimpedidos TV 02 (Eventos)",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1103065.m3u8",
+            "image": "https://i.imgur.com/81T323O.jpeg",
+            "imageFiller": "fit",
+            "playerLabel": "Desimpedidos TV 02 (Eventos)"
+          },
+          {
+            "title": "F1 TV",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1135383.m3u8",
+            "image": "https://cdn-icons-png.flaticon.com/512/2418/2418779.png",
+            "imageFiller": "fit",
+            "playerLabel": "F1 TV"
+          },
+          {
+            "title": "Flograppling: BJJ 01 (Eventos)",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/618993.m3u8",
+            "image": "https://thumbs.dreamstime.com/b/ppv-pay-per-view-type-pay-television-webcast-service-enables-viewer-to-pay-to-watch-individual-events-via-private-291228357.jpg",
+            "imageFiller": "fit",
+            "playerLabel": "Flograppling: BJJ 01 (Eventos)"
+          },
+          {
+            "title": "Flograppling: BJJ 02 (Eventos)",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/618994.m3u8",
+            "image": "https://thumbs.dreamstime.com/b/ppv-pay-per-view-type-pay-television-webcast-service-enables-viewer-to-pay-to-watch-individual-events-via-private-291228357.jpg",
+            "imageFiller": "fit",
+            "playerLabel": "Flograppling: BJJ 02 (Eventos)"
+          },
+          {
+            "title": "Flograppling: BJJ 03 (Eventos)",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1093840.m3u8",
+            "image": "http://canais.is/imgs/ppv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Flograppling: BJJ 03 (Eventos)"
+          },
+          {
+            "title": "Flograppling: BJJ 04 (Eventos)",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1097172.m3u8",
+            "image": "http://canais.is/imgs/ppv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Flograppling: BJJ 04 (Eventos)"
+          },
+          {
+            "title": "Furacão Athletico HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142437.m3u8",
+            "image": "http://www.fontedoscanais.com/logos/canais/furacaolive.png",
+            "imageFiller": "fit",
+            "playerLabel": "Furacão Athletico HD"
+          },
+          {
+            "title": "Kings League Brasil 01",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1088852.m3u8",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkmzbrLShDwdiOMHJhp9iPW5WSnBZ4jGtD_AOX-zC78M9IZHFKH3aE4qk&s=10",
+            "imageFiller": "fit",
+            "playerLabel": "Kings League Brasil 01"
+          },
+          {
+            "title": "Redbull TV HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/142432.m3u8",
+            "image": "http://canais.is/imgs/redbull-tv.png",
+            "imageFiller": "fit",
+            "playerLabel": "Redbull TV HD"
+          },
+          {
+            "title": "Tv Papão (Eventos)",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/603578.m3u8",
+            "image": "https://iili.io/JGsJdAX.png",
+            "imageFiller": "fit",
+            "playerLabel": "Tv Papão (Eventos)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat_14",
+      "icon": "live-tv",
+      "label": "Variedades",
+      "data": {
+        "type": "list",
+        "headline": "Variedades",
+        "background": "#101010",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "fit"
+        },
+        "items": [
+          {
+            "title": "BIS FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/402.m3u8",
+            "image": "http://canais.is/imgs/bis-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "BIS FHD"
+          },
+          {
+            "title": "BIS HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/403.m3u8",
+            "image": "http://canais.is/imgs/bis-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "BIS HD"
+          },
+          {
+            "title": "BIS SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/401.m3u8",
+            "image": "http://canais.is/imgs/bis-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "BIS SD"
+          },
+          {
+            "title": "CNBC Brasil HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/632622.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/CNBC_2023.svg/1200px-CNBC_2023.svg.png",
+            "imageFiller": "fit",
+            "playerLabel": "CNBC Brasil HD"
+          },
+          {
+            "title": "E! FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/418.m3u8",
+            "image": "http://canais.is/imgs/e-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "E! FHD"
+          },
+          {
+            "title": "E! HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/419.m3u8",
+            "image": "http://canais.is/imgs/e-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "E! HD"
+          },
+          {
+            "title": "E! SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/417.m3u8",
+            "image": "http://canais.is/imgs/e-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "E! SD"
+          },
+          {
+            "title": "Film & Arts FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/820.m3u8",
+            "image": "https://cdn.reweb.io/hagah/image/4RVZeK9hKfjJPigBxFtMO9LoS9I=/300x300/top/smart/hagah/a/a1/film-arts-a1959afb.png",
+            "imageFiller": "fit",
+            "playerLabel": "Film & Arts FHD"
+          },
+          {
+            "title": "Film & Arts HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/463.m3u8",
+            "image": "https://cdn.reweb.io/hagah/image/4RVZeK9hKfjJPigBxFtMO9LoS9I=/300x300/top/smart/hagah/a/a1/film-arts-a1959afb.png",
+            "imageFiller": "fit",
+            "playerLabel": "Film & Arts HD"
+          },
+          {
+            "title": "Film & Arts SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/462.m3u8",
+            "image": "https://cdn.reweb.io/hagah/image/4RVZeK9hKfjJPigBxFtMO9LoS9I=/300x300/top/smart/hagah/a/a1/film-arts-a1959afb.png",
+            "imageFiller": "fit",
+            "playerLabel": "Film & Arts SD"
+          },
+          {
+            "title": "Food Network FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/423.m3u8",
+            "image": "http://canais.is/imgs/foodnetwork.png",
+            "imageFiller": "fit",
+            "playerLabel": "Food Network FHD"
+          },
+          {
+            "title": "Food Network HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/424.m3u8",
+            "image": "http://canais.is/imgs/foodnetwork.png",
+            "imageFiller": "fit",
+            "playerLabel": "Food Network HD"
+          },
+          {
+            "title": "Food Network SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/422.m3u8",
+            "image": "http://canais.is/imgs/foodnetwork.png",
+            "imageFiller": "fit",
+            "playerLabel": "Food Network SD"
+          },
+          {
+            "title": "Globoplay Novelas FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1353.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Globoplay_Novelas.svg/2560px-Globoplay_Novelas.svg.png",
+            "imageFiller": "fit",
+            "playerLabel": "Globoplay Novelas FHD"
+          },
+          {
+            "title": "Globoplay Novelas HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/447.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Globoplay_Novelas.svg/2560px-Globoplay_Novelas.svg.png",
+            "imageFiller": "fit",
+            "playerLabel": "Globoplay Novelas HD"
+          },
+          {
+            "title": "Globoplay Novelas SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/446.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Globoplay_Novelas.svg/2560px-Globoplay_Novelas.svg.png",
+            "imageFiller": "fit",
+            "playerLabel": "Globoplay Novelas SD"
+          },
+          {
+            "title": "GNT FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/427.m3u8",
+            "image": "http://canais.is/imgs/gnt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "GNT FHD"
+          },
+          {
+            "title": "GNT HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/428.m3u8",
+            "image": "http://canais.is/imgs/gnt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "GNT HD"
+          },
+          {
+            "title": "GNT SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/426.m3u8",
+            "image": "http://canais.is/imgs/gnt-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "GNT SD"
+          },
+          {
+            "title": "HGTV FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/632400.m3u8",
+            "image": "http://canais.is/imgs/hgtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HGTV FHD"
+          },
+          {
+            "title": "HGTV HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/598.m3u8",
+            "image": "http://canais.is/imgs/hgtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HGTV HD"
+          },
+          {
+            "title": "HGTV SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/632402.m3u8",
+            "image": "http://canais.is/imgs/hgtv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HGTV SD"
+          },
+          {
+            "title": "Malhação Fast HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/613939.m3u8",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM4ANces3Nzcf0J82xlx_Akb1KYy7XQ3RIFw&s",
+            "imageFiller": "fit",
+            "playerLabel": "Malhação Fast HD"
+          },
+          {
+            "title": "Modo Viagem FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/430.m3u8",
+            "image": "http://canais.is/imgs/modoviagem-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Modo Viagem FHD"
+          },
+          {
+            "title": "Modo Viagem HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/431.m3u8",
+            "image": "http://canais.is/imgs/modoviagem-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Modo Viagem HD"
+          },
+          {
+            "title": "Modo Viagem SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/429.m3u8",
+            "image": "http://canais.is/imgs/modoviagem-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Modo Viagem SD"
+          },
+          {
+            "title": "Multishow FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1000.m3u8",
+            "image": "http://canais.is/imgs/multishow-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Multishow FHD"
+          },
+          {
+            "title": "Multishow HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/437.m3u8",
+            "image": "http://canais.is/imgs/multishow-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Multishow HD"
+          },
+          {
+            "title": "Multishow SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/435.m3u8",
+            "image": "http://canais.is/imgs/multishow-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Multishow SD"
+          },
+          {
+            "title": "Music Box Brazil HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1005.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/LogoMusicRoxo.png",
+            "imageFiller": "fit",
+            "playerLabel": "Music Box Brazil HD"
+          },
+          {
+            "title": "Music Box Brazil SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1003.m3u8",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/LogoMusicRoxo.png",
+            "imageFiller": "fit",
+            "playerLabel": "Music Box Brazil SD"
+          },
+          {
+            "title": "Sabor e Arte HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1122783.m3u8",
+            "image": "http://yan.boatv.at/imgs/saborearte-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Sabor e Arte HD"
+          },
+          {
+            "title": "Sabor&Arte FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1485.m3u8",
+            "image": "http://canais.is/imgs/saborearte-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Sabor&Arte FHD"
+          },
+          {
+            "title": "TLC FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1224.m3u8",
+            "image": "http://canais.is/imgs/tlc-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "TLC FHD"
+          },
+          {
+            "title": "TLC HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/441.m3u8",
+            "image": "http://canais.is/imgs/tlc-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "TLC HD"
+          },
+          {
+            "title": "TLC SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/439.m3u8",
+            "image": "http://canais.is/imgs/tlc-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "TLC SD"
+          },
+          {
+            "title": "Trace Brazuca HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/525.m3u8",
+            "image": "http://canais.is/imgs/trace-brazuca.png",
+            "imageFiller": "fit",
+            "playerLabel": "Trace Brazuca HD"
+          },
+          {
+            "title": "TruTV SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/445.m3u8",
+            "image": "http://canais.is/imgs/trutv-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "TruTV SD"
+          },
+          {
+            "title": "Viva 70 Fast",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/584378.m3u8",
+            "image": "http://canais.is/imgs/viva-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Viva 70 Fast"
+          },
+          {
+            "title": "Viva 80 Fast",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/584379.m3u8",
+            "image": "http://canais.is/imgs/viva-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "Viva 80 Fast"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat_15",
+      "icon": "live-tv",
+      "label": "ESPN",
+      "data": {
+        "type": "list",
+        "headline": "ESPN",
+        "background": "#101010",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "fit"
+        },
+        "items": [
+          {
+            "title": "ESPN 1 FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/631.m3u8",
+            "image": "http://canais.is/imgs/espn-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 1 FHD"
+          },
+          {
+            "title": "ESPN 1 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/632.m3u8",
+            "image": "http://canais.is/imgs/espn-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 1 HD"
+          },
+          {
+            "title": "ESPN 1 SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/620.m3u8",
+            "image": "http://canais.is/imgs/espn-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 1 SD"
+          },
+          {
+            "title": "ESPN 2 FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/622.m3u8",
+            "image": "http://canais.is/imgs/espn2.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 2 FHD"
+          },
+          {
+            "title": "ESPN 2 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/623.m3u8",
+            "image": "http://canais.is/imgs/espn2.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 2 HD"
+          },
+          {
+            "title": "ESPN 2 SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/621.m3u8",
+            "image": "http://canais.is/imgs/espn2.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 2 SD"
+          },
+          {
+            "title": "ESPN 3 FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/802.m3u8",
+            "image": "http://canais.is/imgs/espn3.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 3 FHD"
+          },
+          {
+            "title": "ESPN 3 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/625.m3u8",
+            "image": "http://canais.is/imgs/espn3.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 3 HD"
+          },
+          {
+            "title": "ESPN 3 SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/624.m3u8",
+            "image": "http://canais.is/imgs/espn3.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 3 SD"
+          },
+          {
+            "title": "ESPN 4 FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/627.m3u8",
+            "image": "http://canais.is/imgs/espn4.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 4 FHD"
+          },
+          {
+            "title": "ESPN 4 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/629.m3u8",
+            "image": "http://canais.is/imgs/espn4.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 4 HD"
+          },
+          {
+            "title": "ESPN 4 SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/626.m3u8",
+            "image": "http://canais.is/imgs/espn4.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 4 SD"
+          },
+          {
+            "title": "ESPN 5 FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/585423.m3u8",
+            "image": "https://www.pngall.com/wp-content/uploads/12/ESPN-Sports-PNG-Photo.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 5 FHD"
+          },
+          {
+            "title": "ESPN 5 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/585424.m3u8",
+            "image": "https://www.pngall.com/wp-content/uploads/12/ESPN-Sports-PNG-Photo.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 5 HD"
+          },
+          {
+            "title": "ESPN 5 SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/585425.m3u8",
+            "image": "https://www.pngall.com/wp-content/uploads/12/ESPN-Sports-PNG-Photo.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 5 SD"
+          },
+          {
+            "title": "ESPN 6 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/810.m3u8",
+            "image": "http://canais.is/imgs/espn-extra.png",
+            "imageFiller": "fit",
+            "playerLabel": "ESPN 6 HD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat_16",
+      "icon": "live-tv",
+      "label": "Hbo",
+      "data": {
+        "type": "list",
+        "headline": "Hbo",
+        "background": "#101010",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "fit"
+        },
+        "items": [
+          {
+            "title": "HBO 1 FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/474.m3u8",
+            "image": "http://canais.is/imgs/hbo-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO 1 FHD"
+          },
+          {
+            "title": "HBO 1 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/475.m3u8",
+            "image": "http://canais.is/imgs/hbo-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO 1 HD"
+          },
+          {
+            "title": "HBO 1 SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/467.m3u8",
+            "image": "http://canais.is/imgs/hbo-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO 1 SD"
+          },
+          {
+            "title": "HBO 2 FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/469.m3u8",
+            "image": "http://canais.is/imgs/hbo2-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO 2 FHD"
+          },
+          {
+            "title": "HBO 2 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/470.m3u8",
+            "image": "http://canais.is/imgs/hbo2-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO 2 HD"
+          },
+          {
+            "title": "HBO 2 SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/468.m3u8",
+            "image": "http://canais.is/imgs/hbo2-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO 2 SD"
+          },
+          {
+            "title": "HBO Family FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/472.m3u8",
+            "image": "http://canais.is/imgs/hbofamily-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO Family FHD"
+          },
+          {
+            "title": "HBO Family HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/473.m3u8",
+            "image": "http://canais.is/imgs/hbofamily-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO Family HD"
+          },
+          {
+            "title": "HBO Family SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/471.m3u8",
+            "image": "http://canais.is/imgs/hbofamily-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO Family SD"
+          },
+          {
+            "title": "HBO Mundi FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/477.m3u8",
+            "image": "http://canais.is/imgs/hbomundi-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO Mundi FHD"
+          },
+          {
+            "title": "HBO Mundi HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/478.m3u8",
+            "image": "http://canais.is/imgs/hbomundi-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO Mundi HD"
+          },
+          {
+            "title": "HBO Mundi SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/476.m3u8",
+            "image": "http://canais.is/imgs/hbomundi-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO Mundi SD"
+          },
+          {
+            "title": "HBO Pop FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/934.m3u8",
+            "image": "http://canais.is/imgs/hbopop-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO Pop FHD"
+          },
+          {
+            "title": "HBO Pop HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/480.m3u8",
+            "image": "http://canais.is/imgs/hbopop-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO Pop HD"
+          },
+          {
+            "title": "HBO Pop SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/479.m3u8",
+            "image": "http://canais.is/imgs/hbopop-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO Pop SD"
+          },
+          {
+            "title": "HBO Signature FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/482.m3u8",
+            "image": "http://canais.is/imgs/hbosignature-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO Signature FHD"
+          },
+          {
+            "title": "HBO Signature HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/483.m3u8",
+            "image": "http://canais.is/imgs/hbosignature-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO Signature HD"
+          },
+          {
+            "title": "HBO Signature SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/481.m3u8",
+            "image": "http://canais.is/imgs/hbosignature-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO Signature SD"
+          },
+          {
+            "title": "HBO Xtreme FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/485.m3u8",
+            "image": "http://canais.is/imgs/hboxtreme-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO Xtreme FHD"
+          },
+          {
+            "title": "HBO Xtreme HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/486.m3u8",
+            "image": "http://canais.is/imgs/hboxtreme-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO Xtreme HD"
+          },
+          {
+            "title": "HBO Xtreme SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/484.m3u8",
+            "image": "http://canais.is/imgs/hboxtreme-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO Xtreme SD"
+          },
+          {
+            "title": "HBO+ FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/488.m3u8",
+            "image": "http://canais.is/imgs/hboplus-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO+ FHD"
+          },
+          {
+            "title": "HBO+ HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/489.m3u8",
+            "image": "http://canais.is/imgs/hboplus-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO+ HD"
+          },
+          {
+            "title": "HBO+ SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/487.m3u8",
+            "image": "http://canais.is/imgs/hboplus-channel.png",
+            "imageFiller": "fit",
+            "playerLabel": "HBO+ SD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat_17",
+      "icon": "live-tv",
+      "label": "Premiere FC",
+      "data": {
+        "type": "list",
+        "headline": "Premiere FC",
+        "background": "#101010",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "fit"
+        },
+        "items": [
+          {
+            "title": "Premiere 1 Clubes FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/18.m3u8",
+            "image": "http://canais.is/imgs/premiere-clube.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 1 Clubes FHD"
+          },
+          {
+            "title": "Premiere 1 Clubes HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/19.m3u8",
+            "image": "http://canais.is/imgs/premiere-clube.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 1 Clubes HD"
+          },
+          {
+            "title": "Premiere 1 Clubes SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/17.m3u8",
+            "image": "http://canais.is/imgs/premiere-clube.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 1 Clubes SD"
+          },
+          {
+            "title": "Premiere 2 FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/3.m3u8",
+            "image": "http://canais.is/imgs/premiere.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 2 FHD"
+          },
+          {
+            "title": "Premiere 2 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/4.m3u8",
+            "image": "http://canais.is/imgs/premiere.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 2 HD"
+          },
+          {
+            "title": "Premiere 2 SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/2.m3u8",
+            "image": "http://canais.is/imgs/premiere.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 2 SD"
+          },
+          {
+            "title": "Premiere 3 FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/6.m3u8",
+            "image": "http://canais.is/imgs/premiere.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 3 FHD"
+          },
+          {
+            "title": "Premiere 3 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/7.m3u8",
+            "image": "http://canais.is/imgs/premiere.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 3 HD"
+          },
+          {
+            "title": "Premiere 3 SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/5.m3u8",
+            "image": "http://canais.is/imgs/premiere.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 3 SD"
+          },
+          {
+            "title": "Premiere 4 FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/9.m3u8",
+            "image": "http://canais.is/imgs/premiere.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 4 FHD"
+          },
+          {
+            "title": "Premiere 4 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/10.m3u8",
+            "image": "http://canais.is/imgs/premiere.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 4 HD"
+          },
+          {
+            "title": "Premiere 4 SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/8.m3u8",
+            "image": "http://canais.is/imgs/premiere.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 4 SD"
+          },
+          {
+            "title": "Premiere 5 FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/12.m3u8",
+            "image": "http://canais.is/imgs/premiere.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 5 FHD"
+          },
+          {
+            "title": "Premiere 5 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/13.m3u8",
+            "image": "http://canais.is/imgs/premiere.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 5 HD"
+          },
+          {
+            "title": "Premiere 5 SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/11.m3u8",
+            "image": "http://canais.is/imgs/premiere.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 5 SD"
+          },
+          {
+            "title": "Premiere 6 FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/14.m3u8",
+            "image": "http://canais.is/imgs/premiere.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 6 FHD"
+          },
+          {
+            "title": "Premiere 6 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/15.m3u8",
+            "image": "http://canais.is/imgs/premiere.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 6 HD"
+          },
+          {
+            "title": "Premiere 7 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/16.m3u8",
+            "image": "http://canais.is/imgs/premiere.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 7 HD"
+          },
+          {
+            "title": "Premiere 8 FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1110164.m3u8",
+            "image": "http://canais.is/imgs/premiere-clube.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 8 FHD"
+          },
+          {
+            "title": "Premiere 8 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/637179.m3u8",
+            "image": "http://canais.is/imgs/premiere-clube.png",
+            "imageFiller": "fit",
+            "playerLabel": "Premiere 8 HD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat_18",
+      "icon": "live-tv",
+      "label": "SporTV",
+      "data": {
+        "type": "list",
+        "headline": "SporTV",
+        "background": "#101010",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "fit"
+        },
+        "items": [
+          {
+            "title": "SporTV 1 FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/658.m3u8",
+            "image": "http://canais.is/imgs/sportv.png",
+            "imageFiller": "fit",
+            "playerLabel": "SporTV 1 FHD"
+          },
+          {
+            "title": "SporTV 1 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/659.m3u8",
+            "image": "http://canais.is/imgs/sportv.png",
+            "imageFiller": "fit",
+            "playerLabel": "SporTV 1 HD"
+          },
+          {
+            "title": "SporTV 1 SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/652.m3u8",
+            "image": "http://canais.is/imgs/sportv.png",
+            "imageFiller": "fit",
+            "playerLabel": "SporTV 1 SD"
+          },
+          {
+            "title": "SporTV 2 FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/654.m3u8",
+            "image": "http://canais.is/imgs/sportv-2.png",
+            "imageFiller": "fit",
+            "playerLabel": "SporTV 2 FHD"
+          },
+          {
+            "title": "SporTV 2 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/655.m3u8",
+            "image": "http://canais.is/imgs/sportv-2.png",
+            "imageFiller": "fit",
+            "playerLabel": "SporTV 2 HD"
+          },
+          {
+            "title": "SporTV 2 SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/653.m3u8",
+            "image": "http://canais.is/imgs/sportv-2.png",
+            "imageFiller": "fit",
+            "playerLabel": "SporTV 2 SD"
+          },
+          {
+            "title": "SporTV 3 FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1171.m3u8",
+            "image": "http://canais.is/imgs/sportv-3.png",
+            "imageFiller": "fit",
+            "playerLabel": "SporTV 3 FHD"
+          },
+          {
+            "title": "SporTV 3 HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/657.m3u8",
+            "image": "http://canais.is/imgs/sportv-3.png",
+            "imageFiller": "fit",
+            "playerLabel": "SporTV 3 HD"
+          },
+          {
+            "title": "SporTV 3 SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/656.m3u8",
+            "image": "http://canais.is/imgs/sportv-3.png",
+            "imageFiller": "fit",
+            "playerLabel": "SporTV 3 SD"
+          },
+          {
+            "title": "SporTV 4 HD (Eventos)",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/624353.m3u8",
+            "image": "https://radiosintoniaesportiva.com.br/wp-content/uploads/2021/11/sportv-logo-1-1024x768.jpg",
+            "imageFiller": "fit",
+            "playerLabel": "SporTV 4 HD (Eventos)"
+          },
+          {
+            "title": "SporTV 5 HD (Eventos)",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1116463.m3u8",
+            "image": "https://logodownload.org/wp-content/uploads/2017/07/sportv-logo-2-1.png",
+            "imageFiller": "fit",
+            "playerLabel": "SporTV 5 HD (Eventos)"
+          },
+          {
+            "title": "SporTV 6 HD (Eventos)",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/1116464.m3u8",
+            "image": "https://logodownload.org/wp-content/uploads/2017/07/sportv-logo-2-1.png",
+            "imageFiller": "fit",
+            "playerLabel": "SporTV 6 HD (Eventos)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat_19",
+      "icon": "live-tv",
+      "label": "Telecine",
+      "data": {
+        "type": "list",
+        "headline": "Telecine",
+        "background": "#101010",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "fit"
+        },
+        "items": [
+          {
+            "title": "Telecine Action FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/503.m3u8",
+            "image": "http://canais.is/imgs/telecine-action.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Action FHD"
+          },
+          {
+            "title": "Telecine Action HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/504.m3u8",
+            "image": "http://canais.is/imgs/telecine-action.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Action HD"
+          },
+          {
+            "title": "Telecine Action SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/502.m3u8",
+            "image": "http://canais.is/imgs/telecine-action.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Action SD"
+          },
+          {
+            "title": "Telecine Cult FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/506.m3u8",
+            "image": "http://canais.is/imgs/telecine-cult.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Cult FHD"
+          },
+          {
+            "title": "Telecine Cult HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/507.m3u8",
+            "image": "http://canais.is/imgs/telecine-cult.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Cult HD"
+          },
+          {
+            "title": "Telecine Cult SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/505.m3u8",
+            "image": "http://canais.is/imgs/telecine-cult.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Cult SD"
+          },
+          {
+            "title": "Telecine Fun FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/509.m3u8",
+            "image": "http://canais.is/imgs/telecine-fun.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Fun FHD"
+          },
+          {
+            "title": "Telecine Fun HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/510.m3u8",
+            "image": "http://canais.is/imgs/telecine-fun.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Fun HD"
+          },
+          {
+            "title": "Telecine Fun SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/508.m3u8",
+            "image": "http://canais.is/imgs/telecine-fun.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Fun SD"
+          },
+          {
+            "title": "Telecine Pipoca FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/512.m3u8",
+            "image": "http://canais.is/imgs/telecine-pipoca.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Pipoca FHD"
+          },
+          {
+            "title": "Telecine Pipoca HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/513.m3u8",
+            "image": "http://canais.is/imgs/telecine-pipoca.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Pipoca HD"
+          },
+          {
+            "title": "Telecine Pipoca SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/511.m3u8",
+            "image": "http://canais.is/imgs/telecine-pipoca.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Pipoca SD"
+          },
+          {
+            "title": "Telecine Premium FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/515.m3u8",
+            "image": "http://canais.is/imgs/telecine-premium.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Premium FHD"
+          },
+          {
+            "title": "Telecine Premium HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/516.m3u8",
+            "image": "http://canais.is/imgs/telecine-premium.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Premium HD"
+          },
+          {
+            "title": "Telecine Premium SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/514.m3u8",
+            "image": "http://canais.is/imgs/telecine-premium.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Premium SD"
+          },
+          {
+            "title": "Telecine Touch FHD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/518.m3u8",
+            "image": "http://canais.is/imgs/telecine-touch.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Touch FHD"
+          },
+          {
+            "title": "Telecine Touch HD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/519.m3u8",
+            "image": "http://canais.is/imgs/telecine-touch.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Touch HD"
+          },
+          {
+            "title": "Telecine Touch SD",
+            "action": "video:http://main.kraps.pw:80/346091887/783902286/517.m3u8",
+            "image": "http://canais.is/imgs/telecine-touch.png",
+            "imageFiller": "fit",
+            "playerLabel": "Telecine Touch SD"
+          }
+        ]
+      }
+    }
+  ]
+}
